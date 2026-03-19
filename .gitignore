@@ -1,0 +1,42 @@
+# Data (large files)
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.zip
+
+# Processed data (reproducible)
+data/processed/
+
+# Model artifacts
+outputs/models/*.pkl
+outputs/models/*.joblib
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Virtual environment
+venv/
+env/
+.env/
+
+# Streamlit
+.streamlit/
+
+# Temporary
+*.tmp
+*.log
